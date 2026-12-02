@@ -114,3 +114,5 @@ pnpm pack:tarball && dsh plugin --profile <name> add <输出的 .tgz 绝对路�
 贴日志前先删掉 API Key、账户数据与账本路径。
 
 本项目以 [MIT](LICENSE) 许可开源。变更记录见 [CHANGELOG.md](https://github.com/FTShare-Lab/dsh-plugin-fft-bundle/blob/dev/CHANGELOG.md)。
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
