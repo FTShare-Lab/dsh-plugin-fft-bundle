@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/@dsh-ft/finance-all-in-one)](https://www.npmjs.com/package/@dsh-ft/finance-all-in-one)
 [![license](https://img.shields.io/npm/l/@dsh-ft/finance-all-in-one)](LICENSE)
 
-一次安装，把 DeepSeek Harness 组装成一座金融工作台：FTShare 数据面、K 线图表、出图技能、A 股 / 商品期货模拟盘。
+一次安装，把 DeepSeek Harness 组装成一座金融工作台：170+ 免费数据接口、K 线图表、出图技能、A 股 / 商品期货模拟盘。
 
 一次对话，按自然语言画出四类图：走势、热力图、瀑布图与产业链。
 
@@ -18,6 +18,10 @@
 ![模拟交易：订单页的待开盘委托与已撤记录](https://raw.githubusercontent.com/FTShare-Lab/dsh-plugin-fft-bundle/dev/assets/screenshots/orders.jpg)
 
 > DSH ≥ 0.2.1-rc.2 · 装完新会话就是金融模式 · K 线由依赖安装 · 账本保存在本地
+
+有问题、想提需求，或单纯想讨论行情，可以扫码进群（二维码失效会定时更新）：
+
+![扫码进群反馈需求](https://raw.githubusercontent.com/FTShare-Lab/dsh-plugin-fft-bundle/dev/assets/community-wechat-20261202.png)
 
 ## 装了什么
 
